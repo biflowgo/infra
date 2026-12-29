@@ -1,0 +1,7 @@
+.tfvars
+.env
+
+# Terraform: el estado contiene credenciales del clúster
+.terraform/
+*.tfstate
+*.tfstate.*
